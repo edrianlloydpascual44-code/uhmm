@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will You Be My Valentine?</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #ffd6e8;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      width: 300px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    img {
+      width: 200px;
+      margin: 15px 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yesBtn {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #999;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Will you be my Valentine? 💖</h1><
+
+    <br>
+    <button id="yesBtn" onclick="yes()">Yes 💕</button>
+    <button id="noBtn" onmouseover="moveNo()">No 😢</button>
+  </div>
+
+  <script>
+    function yes() {
+      document.body.innerHTML = `
+        <div style="text-align:center;">
+          <h1 style="color:#ff4d6d;">Knew you would say yes! 💘</h1>
+          <img src="https://media.tenor.com/6qzqvJkH4gQAAAAi/bunny-hug.gif" width="250">
+          </div>
+      `;
+     }
+
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      noBtn.style.left = Math.random() * (window.innerWidth - 100) + "px";
+      noBtn.style.top = Math.random() * (window.innerHeight - 50) + "px";
+    }
+  </script>
+
+</body>
+
+</html>
